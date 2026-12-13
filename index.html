@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Videollamada con Jitsi</title></head>
+<body>
+  <h1>Ejemplo de videollamada con Jitsi Meet</h1>
+  <p>Demostración: la llamada incrustada se corta a los 5 minutos.</p>
+  <div id="sala"></div>
+  <script src="https://meet.jit.si/external_api.js"></script>
+  <script>
+    new JitsiMeetExternalAPI("meet.jit.si", {
+      roomName: "UNH-Videollamadas-Sistemas-2026",
+      height: 500,
+      parentNode: document.getElementById("sala")
+    });
+  </script>
+</body>
+</html>
