@@ -22,4 +22,5 @@ Estudio comparativo - Universidad Nacional de Huancavelica
 - [Google Meet](meet/)
 - [Zoom](zoom/)
 - [Microsoft Teams](teams/)
+- [Jitsi Meet](jitsi/)
 - [Jitsi en una página web](index.html)
